@@ -1,6 +1,6 @@
 # Intake Review Governance
 
-<!-- current-package: 0.2.10 -->
+<!-- current-package: 0.2.11 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,13 @@ Finde Lücken und Widersprüche im Auftrag vor der Umsetzung.
 
 ## Einstieg / Getting started
 
-**v0.2.10** · Spec Kit `>=0.8.3` · Priorität / Priority **65**
+**v0.2.11** · Spec Kit `>=0.8.3` · Priorität / Priority **65**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info intake-review-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases/tag/v0.2.10) · [Versionshinweise v0.2.10](docs/release-0.2.10-validation.md) · [Früherer Nachweis v0.2.6](docs/release-0.2.6-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases/tag/v0.2.11) · [Versionshinweise v0.2.11](docs/release-0.2.11-validation.md) · [Früherer Nachweis v0.2.6](docs/release-0.2.6-validation.md)
 
 **English**
 
@@ -34,7 +34,7 @@ Vergleiche pro Anforderung die Voraussetzungen, Grenzwerte, erwarteten Ergebniss
 
 <span lang="en">Compare prerequisites, boundaries, expected outcomes and recovery steps for each affected interface. Cite both sources of a contradiction. Request a domain decision for an unexplained difference or a missing testable acceptance criterion. Never choose the business rule automatically.</span>
 
-Paketversion / Package version: **0.2.10**. Laufende `Active`-Serien mit
+Paketversion / Package version: **0.2.11**. Laufende `Active`-Serien mit
 mindestens einem `Active`-Mitglied bleiben ohne weiteren `Eligible`-Kandidaten
 gueltig; `eligibleCandidate` ist dann `N/A`. `Ready` verlangt weiterhin genau
 einen Kandidaten. Mehrfachkandidaten, Hash-, Pfad- und Abhaengigkeitsfehler
@@ -44,9 +44,9 @@ Running Active series with an Active member may have no additional Eligible
 candidate. The candidate remains N/A; this grants no execution authority.
 Ready still requires exactly one candidate, and all integrity checks remain.
 
-Beispiel für das Zusammenspiel von Authoring 0.3.15, Review 0.2.10 und Sequencing 0.3.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
+Beispiel für das Zusammenspiel von Authoring 0.3.16, Review 0.2.11 und Sequencing 0.4.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
 
-Example with Authoring 0.3.15, Review 0.2.10 and Sequencing 0.3.0. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
+Example with Authoring 0.3.16, Review 0.2.11 and Sequencing 0.4.0. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
 
 Fuer die Python-basierten Pruefungen eine gepflegte Python-Version verwenden.
 macOS-System-Python 3.9 kann gueltige UTC-Zeitstempel mit sieben Nachkommastellen
@@ -159,7 +159,7 @@ Leserpfad / Reader path: [Install](#install) → [Commands](#commands) →
 ## Installation / Install
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-intake-review-governance/archive/refs/tags/v0.2.10.zip --priority 65
+specify preset add --from https://github.com/hindermath/spec-kit-preset-intake-review-governance/archive/refs/tags/v0.2.11.zip --priority 65
 specify preset list
 specify preset resolve intake-review-policy-template
 ```

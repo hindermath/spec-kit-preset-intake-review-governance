@@ -1,10 +1,10 @@
 # Intake Review Governance – Anleitung
 
-<!-- current-package: 0.2.10 -->
+<!-- current-package: 0.2.11 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.2.10** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases/tag/v0.2.10) · [Versionshinweise v0.2.10](release-0.2.10-validation.md) · [Früherer Nachweis v0.2.6](release-0.2.6-validation.md)
+**v0.2.11** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases/tag/v0.2.11) · [Versionshinweise v0.2.11](release-0.2.11-validation.md) · [Früherer Nachweis v0.2.6](release-0.2.6-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info intake-review-governance
 specify preset resolve intake-review-policy-template
 ~~~
 
-`info` soll `intake-review-governance` in Version v0.2.10 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `intake-review-governance` in Version v0.2.11 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 
@@ -73,7 +73,7 @@ Die Rolle beschreibt die Art der Aufgabe. Die Tabelle zeigt die Zuordnung in [mo
 
 Die Installation wechselt kein Modell. Treffen mehrere Vorgaben zusammen, beachtet der autonome Ablauf die stärkste erforderliche Rolle. Die Priorität regelt die Reihenfolge der Vorlagen. Auch ein reiner Zugriffstest kann Kontingent verbrauchen und braucht eine eigene Freigabe.
 
-Beispiel für das Zusammenspiel von Authoring 0.3.15, Review 0.2.10 und Sequencing 0.3.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
+Beispiel für das Zusammenspiel von Authoring 0.3.16, Review 0.2.11 und Sequencing 0.4.0. Das frühere Beispiel mit 0.3.10, 0.2.7 und 0.2.11 ist historisch. Die Versionsliste belegt keinen Feldtest.
 
 <a id="help"></a>
 
