@@ -1,10 +1,10 @@
 # Intake Review Governance – User guide
 
-<!-- current-package: 0.2.11 -->
+<!-- current-package: 0.2.12 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.2.11** · [Release](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases/tag/v0.2.11) · [Version notes v0.2.11](release-0.2.11-validation.md) · [Earlier record v0.2.6](release-0.2.6-validation.md)
+**v0.2.12** · [Release](https://github.com/hindermath/spec-kit-preset-intake-review-governance/releases) · [Version notes v0.2.12](release-0.2.12-validation.md) · [Earlier record v0.2.6](release-0.2.6-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info intake-review-governance
 specify preset resolve intake-review-policy-template
 ~~~
 
-Expect `info` to show `intake-review-governance` at v0.2.11. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `intake-review-governance` at v0.2.12. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
@@ -73,7 +73,7 @@ A role describes the type of task. The table shows the assignments in [model-rou
 
 Installation leaves the model unchanged. Where roles overlap, the autonomous workflow uses the strongest required role. Priority orders templates. Even an access check can use quota and needs separate approval.
 
-Example with Authoring 0.3.16, Review 0.2.11 and Sequencing 0.4.0. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
+Example with Authoring 0.3.17, Review 0.2.12 and Sequencing 0.4.1. The earlier example with 0.3.10, 0.2.7 and 0.2.11 is historical. A version list provides no field test evidence.
 
 <a id="help"></a>
 
